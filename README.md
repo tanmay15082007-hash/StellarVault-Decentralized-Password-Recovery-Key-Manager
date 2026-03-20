@@ -1,4 +1,4 @@
-StellarVault - Decentralized Password Recovery Key Manager
+### StellarVault - Decentralized Password Recovery Key Manager
 Project Title
 StellarVault: Decentralized Password Recovery Key Manager
 Project Description
